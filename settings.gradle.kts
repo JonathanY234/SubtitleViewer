@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SubtitleViewer"
+rootProject.name = "ExternalSubtitles"
 include(":app")

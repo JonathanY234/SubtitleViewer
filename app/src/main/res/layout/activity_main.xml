@@ -81,10 +81,10 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:gravity="center"
-        android:text="Subtitle Viewer"
+        android:text="\nExternal Subtitles\n"
         android:textAlignment="center"
         android:textColor="#FFFFFF"
-        android:textSize="64sp"
+        android:textSize="48sp"
         android:textStyle="bold"
 
         app:autoSizeMaxTextSize="55sp"

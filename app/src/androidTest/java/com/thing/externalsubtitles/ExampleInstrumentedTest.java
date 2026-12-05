@@ -1,4 +1,4 @@
-package com.thing.subtitleviewer;
+package com.thing.externalsubtitles;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.thing.subtitleviewer", appContext.getPackageName());
+        assertEquals("com.thing.externalsubtitles", appContext.getPackageName());
     }
 }

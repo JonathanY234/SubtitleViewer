@@ -1,4 +1,4 @@
-package com.thing.subtitleviewer;
+package com.thing.externalsubtitles;
 
 public class SubtitlePlaybackState {
     public static boolean playbackPaused = false;

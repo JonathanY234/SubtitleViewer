@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.thing.subtitleviewer"
+    namespace = "com.thing.externalsubtitles"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.thing.subtitleviewer"
+        applicationId = "com.thing.externalsubtitles"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

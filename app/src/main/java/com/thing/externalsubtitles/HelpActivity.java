@@ -1,4 +1,4 @@
-package com.thing.subtitleviewer;
+package com.thing.externalsubtitles;
 
 import android.content.Intent;
 import android.os.Bundle;

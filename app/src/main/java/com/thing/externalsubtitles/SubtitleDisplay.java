@@ -1,4 +1,4 @@
-package com.thing.subtitleviewer;
+package com.thing.externalsubtitles;
 
 import android.annotation.SuppressLint;
 import android.os.Bundle;

@@ -1,4 +1,4 @@
-package com.thing.subtitleviewer;
+package com.thing.externalsubtitles;
 
 import java.io.BufferedReader;
 import java.io.InputStream;
